@@ -95,4 +95,4 @@ above command will start node server on port 80, you can modify the port number 
 
 ✈️ Now we are Ready to see the application
 
-**Thank you so much for reading..😅**
+**Thank you so much for reading..**
